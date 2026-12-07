@@ -1,0 +1,6 @@
+# Tema de la app: fondo oscuro fijo (antes seguía al sistema y cambiaba).
+# El azul distingue las acciones/selecciones (botón primario) del rojo del
+# calendario ("debe mucho"), que sería confuso con el rojo por defecto.
+[theme]
+base = "dark"
+primaryColor = "#4d9fff"
